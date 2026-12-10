@@ -1,0 +1,12 @@
+{
+  "name": "tp_crud",
+  "version": "1.0.0",
+  "description": "CRUD de voitures d'occasion avec Express et SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

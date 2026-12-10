@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Garage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="contenu entete">
+            <div>
+                <p class="logo">GARAGE<span>.</span></p>
+                <h1>Voitures d'occasion</h1>
+            </div>
+            <p class="compteur"><strong id="total">0</strong> voitures</p>
+        </div>
+    </header>
+
+    <main class="contenu colonnes">
+        <section class="carte formulaire">
+            <h2 id="titre-formulaire">Ajouter une voiture</h2>
+            <form id="formulaire">
+                <label>Marque <input type="text" id="marque" placeholder="Renault" required></label>
+                <label>Modèle <input type="text" id="modele" placeholder="Clio 4" required></label>
+                <div class="deux">
+                    <label>Année <input type="number" id="annee" placeholder="2019" required></label>
+                    <label>Kilométrage <input type="number" id="kilometrage" min="0" value="0" required></label>
+                </div>
+                <div class="deux">
+                    <label>Carburant
+                        <select id="carburant">
+                            <option>Essence</option>
+                            <option>Diesel</option>
+                            <option>Hybride</option>
+                            <option>Electrique</option>
+                        </select>
+                    </label>
+                    <label>Prix (€) <input type="number" id="prix" min="0" step="0.01" placeholder="9900" required></label>
+                </div>
+                <label>Description <input type="text" id="description" placeholder="Première main..."></label>
+                <div class="boutons">
+                    <button type="submit" id="bouton-enregistrer">Ajouter</button>
+                    <button type="button" id="bouton-annuler" class="discret" hidden>Annuler</button>
+                </div>
+            </form>
+            <p id="message"></p>
+        </section>
+
+        <section class="carte">
+            <h2>Liste des voitures</h2>
+            <form id="filtres">
+                <label>Modèle <input type="text" id="filtre-keyword" placeholder="Rechercher"></label>
+                <label>Marque <input type="text" id="filtre-marque"></label>
+                <label>Carburant
+                    <select id="filtre-carburant">
+                        <option value="">Tous</option>
+                        <option>Essence</option>
+                        <option>Diesel</option>
+                        <option>Hybride</option>
+                        <option>Electrique</option>
+                    </select>
+                </label>
+                <label>Prix min <input type="number" id="filtre-min" min="0"></label>
+                <label>Prix max <input type="number" id="filtre-max" min="0"></label>
+                <div class="boutons">
+                    <button type="submit">Filtrer</button>
+                    <button type="button" id="bouton-effacer" class="discret">Effacer</button>
+                </div>
+            </form>
+
+            <div class="tableau">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Voiture</th>
+                            <th>Année</th>
+                            <th>Km</th>
+                            <th>Carburant</th>
+                            <th class="droite">Prix</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="lignes"></tbody>
+                </table>
+            </div>
+
+            <div class="pagination">
+                <button type="button" id="precedent" class="discret">← Précédent</button>
+                <span id="page"></span>
+                <button type="button" id="suivant" class="discret">Suivant →</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

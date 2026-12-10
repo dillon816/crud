@@ -1,0 +1,329 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f1f2f4;
+    color: #1c1f24;
+}
+
+.contenu {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* bandeau du haut */
+header {
+    background: #16181d;
+    color: white;
+    padding: 28px 0 70px;
+}
+
+.entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+}
+
+.logo {
+    margin: 0 0 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #9aa0ab;
+}
+
+.logo span {
+    color: #f59e0b;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.9rem;
+    font-weight: 700;
+}
+
+.compteur {
+    margin: 0;
+    color: #9aa0ab;
+    font-size: 0.9rem;
+}
+
+.compteur strong {
+    color: #f59e0b;
+    font-size: 1.6rem;
+    margin-right: 4px;
+}
+
+/* les deux colonnes : formulaire a gauche, liste a droite */
+.colonnes {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 24px;
+    align-items: start;
+    margin-top: -44px;
+    padding-bottom: 40px;
+}
+
+.carte {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 8px 24px rgba(0, 0, 0, 0.05);
+    min-width: 0;
+}
+
+.formulaire {
+    position: sticky;
+    top: 16px;
+    border-top: 4px solid #f59e0b;
+}
+
+h2 {
+    margin: 0 0 16px;
+    font-size: 1.05rem;
+}
+
+/* formulaires */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.deux {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+#filtres {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    align-items: end;
+    padding: 14px;
+    background: #f7f8f9;
+    border-radius: 8px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #5b616c;
+    min-width: 0;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #d3d6db;
+    border-radius: 6px;
+    background: white;
+    font-family: inherit;
+    font-size: 0.92rem;
+    color: #1c1f24;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+}
+
+/* boutons */
+.boutons {
+    display: flex;
+    gap: 8px;
+}
+
+button {
+    padding: 9px 16px;
+    border: 1px solid #16181d;
+    border-radius: 6px;
+    background: #16181d;
+    color: white;
+    font-family: inherit;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+button:hover {
+    background: #33373f;
+}
+
+button:focus-visible {
+    outline: 3px solid rgba(245, 158, 11, 0.6);
+    outline-offset: 2px;
+}
+
+button.discret {
+    background: white;
+    color: #1c1f24;
+    border-color: #d3d6db;
+}
+
+button.discret:hover {
+    background: #f1f2f4;
+}
+
+button.danger {
+    background: white;
+    color: #b3261e;
+    border-color: #e8b4b0;
+}
+
+button.danger:hover {
+    background: #b3261e;
+    border-color: #b3261e;
+    color: white;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+button:disabled:hover {
+    background: white;
+}
+
+/* tableau */
+.tableau {
+    overflow-x: auto;
+    margin-top: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 12px 10px;
+    border-bottom: 1px solid #eceef0;
+    white-space: nowrap;
+    font-size: 0.92rem;
+}
+
+th {
+    font-size: 0.72rem;
+    color: #7b818c;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tbody tr:hover {
+    background: #fafbfc;
+}
+
+.droite {
+    text-align: right;
+}
+
+.marque {
+    font-weight: 700;
+}
+
+.modele {
+    color: #5b616c;
+    font-size: 0.85rem;
+}
+
+.prix {
+    font-weight: 700;
+    text-align: right;
+}
+
+.actions {
+    text-align: right;
+}
+
+td button {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    margin-left: 6px;
+}
+
+.vide {
+    text-align: center;
+    color: #7b818c;
+    padding: 32px 10px;
+}
+
+/* pastille de carburant */
+.pastille {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.pastille.essence {
+    background: #fdecc8;
+    color: #7a4a00;
+}
+
+.pastille.diesel {
+    background: #e3e5e8;
+    color: #33373f;
+}
+
+.pastille.hybride {
+    background: #d8f0dd;
+    color: #17602a;
+}
+
+.pastille.electrique {
+    background: #d9e8fb;
+    color: #154a8f;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 16px;
+    font-size: 0.88rem;
+    color: #5b616c;
+}
+
+#message {
+    min-height: 1.2em;
+    margin: 12px 0 0;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+#message.ok {
+    color: #17602a;
+}
+
+#message.erreur {
+    color: #b3261e;
+}
+
+/* telephone : une seule colonne */
+@media (max-width: 800px) {
+    .colonnes {
+        grid-template-columns: 1fr;
+    }
+
+    .formulaire {
+        position: static;
+    }
+}
